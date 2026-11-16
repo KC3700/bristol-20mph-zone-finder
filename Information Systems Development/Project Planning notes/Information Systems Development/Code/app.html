@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ten Green Bottles</title>
+
+</head>
+<body>
+
+    <p>Ten green bottles, hanging on the wall.</p> 
+
+    <p>Ten green bottles, hanging on the wall.</p>
+    
+    <script>
+        document.write("Ten green bottles, hanging on the wall.<br/>");
+    </script>
+    
+    <script>
+        var bottles = 10;
+        document.write(bottles," green bottles, hanging on the wall.<br/>")
+        document.write(bottles," green bottles, hanging on the wall.<br/>")
+    </script>
+
+    <script>
+        document.write("And if one green bottle should accidentally fall. <br/>")
+        document.write("There'll be ", bottles-1, " bottles left.")
+    </script>
+
+    <br>
+    <br>
+
+    <script> //loop through 0-9/10
+        for (bottles=10; bottles>0; bottles--){
+            document.write(bottles,
+                "green bottles, hanging on the wall,<br/>");
+
+            document.write(bottles,
+                "green bottles, hanging"
+            )
+            
+        }
+    </script>
+
+    <script>
+        function greenBottles(b){
+            document.write(b,
+                "green bottles, hanging on the wall"
+            )
+        }
+        for(bottles=10; bottles>0; bottles--){
+            document.write(greenBottles(bottles) + ",<br/>");
+            document.write(greenBottles(bottles) + ",<br/>");
+            document.write("There'll be",
+                greenBottles(bottles-1) +",<br/>"
+            );
+            document.write
+        }
+    </script>
+
+    
+</body>
+</html>
